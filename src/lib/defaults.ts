@@ -1,8 +1,15 @@
 import type { CmsContent } from "./types";
 
+export const BRAND_LOGO_TEXT =
+  process.env.NEXT_PUBLIC_LOGO_TEXT?.trim() || "ThemeStacker Audit";
+
+export const FOOTER_CREDITS =
+  process.env.NEXT_PUBLIC_FOOTER_CREDITS?.trim() || "Copyright ThemeStacker";
+
 export const APP_CONFIG = {
   slug: "audit",
-  brand: "thrumble.audit",
+  brand: BRAND_LOGO_TEXT,
+  footerCredits: FOOTER_CREDITS,
   defaultApiUrl: "http://127.0.0.1:8001",
   frontendPort: 3001,
   navShowcaseLabel: "Compliance Calendar",
@@ -54,7 +61,7 @@ export const APP_CONFIG = {
   {
     "step": "01",
     "title": "Scope & Nexus Review",
-    "desc": "We map your EINs, multi-state sales tax nexus, GAAP audit scope, and pending IRS tax periods inside thrumble.audit."
+    "desc": `We map your EINs, multi-state sales tax nexus, GAAP audit scope, and pending IRS tax periods inside ${BRAND_LOGO_TEXT}.`
   },
   {
     "step": "02",
@@ -75,14 +82,14 @@ export const APP_CONFIG = {
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
-  "site_name": "thrumble.audit",
+  "site_name": BRAND_LOGO_TEXT,
   "tagline": "US CPA, Audit & Federal/State Tax Compliance ERP",
-  "logo_text": "thrumble.audit",
+  "logo_text": BRAND_LOGO_TEXT,
   "announcement_bar": "Tax Year 2026 Financial Audit & Federal/State Filing Desk is now open \u2014 Schedule your CPA compliance review.",
   "announcement_active": true,
   "hero_badge": "AICPA & PCAOB Aligned Practice ERP \u2022 Live Compliance Engine",
   "hero_title": "Precision Audit, Tax & Regulatory Compliance \u2014 Powered by Real-Time ERP",
-  "hero_subtitle": "From US GAAP Financial Audits and Federal Form 1120/1065 filings to Multi-State Sales & Use Tax, Form 1099/W-2 withholding, and encrypted client vaults, thrumble.audit connects your business directly to our CPA practice workflow.",
+  "hero_subtitle": `From US GAAP Financial Audits and Federal Form 1120/1065 filings to Multi-State Sales & Use Tax, Form 1099/W-2 withholding, and encrypted client vaults, ${BRAND_LOGO_TEXT} connects your business directly to our CPA practice workflow.`,
   "hero_cta_text": "Schedule Audit Consultation",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Explore Compliance Calendar",
@@ -151,13 +158,13 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "showcase_title": "Live US Tax Compliance Calendar & Filing Engine",
-  "showcase_subtitle": "Pulled directly from our thrumble.audit Laravel ERP \u2014 track active compliance rules, federal & state return schedules, and upcoming IRS filing deadlines.",
+  "showcase_subtitle": `Pulled directly from our ${BRAND_LOGO_TEXT} Laravel ERP \u2014 track active compliance rules, federal & state return schedules, and upcoming IRS filing deadlines.`,
   "testimonials_json": [
     {
       "name": "David Gallagher",
       "role": "CFO",
       "organization": "Midwest Precision Manufacturing LLC",
-      "quote": "Having our US GAAP audits, multi-state sales tax reconciliations, and workpapers tracked on thrumble.audit cut our quarter-close turnaround in half.",
+      "quote": `Having our US GAAP audits, multi-state sales tax reconciliations, and workpapers tracked on ${BRAND_LOGO_TEXT} cut our quarter-close turnaround in half.`,
       "rating": 5
     },
     {
@@ -178,7 +185,7 @@ export const DEFAULT_CMS: CmsContent = {
   "faq_json": [
     {
       "question": "How does your portal connect to the ERP backend?",
-      "answer": "All federal and state compliance deadlines, return types, and service inquiries sync directly with our thrumble.audit Laravel ERP database in real time."
+      "answer": `All federal and state compliance deadlines, return types, and service inquiries sync directly with our ${BRAND_LOGO_TEXT} Laravel ERP database in real time.`
     },
     {
       "question": "Can we submit documents securely for IRS and audit filings?",
@@ -197,9 +204,9 @@ export const DEFAULT_CMS: CmsContent = {
   "cta_banner_subtitle": "Speak directly with our CPA audit partners and tax directors for a tailored compliance roadmap.",
   "cta_banner_button_text": "Book a Partner Call",
   "cta_banner_button_link": "/contact",
-  "about_title": "About thrumble.audit Practice",
+  "about_title": `About ${BRAND_LOGO_TEXT} Practice`,
   "about_subtitle": "Combining US CPA rigor with real-time digital practice management.",
-  "about_story": "Founded to modernize financial assurance and tax advisory for high-growth US enterprises, thrumble.audit unifies partner oversight, structured GAAP audit workpapers, federal/state tax lifecycle tracking, and transparent client communication inside one integrated ERP platform. Our team serves manufacturing, SaaS, healthcare, retail, and private equity clients nationwide with uncompromising adherence to AICPA and PCAOB standards.",
+  "about_story": `Founded to modernize financial assurance and tax advisory for high-growth US enterprises, ${BRAND_LOGO_TEXT} unifies partner oversight, structured GAAP audit workpapers, federal/state tax lifecycle tracking, and transparent client communication inside one integrated ERP platform. Our team serves manufacturing, SaaS, healthcare, retail, and private equity clients nationwide with uncompromising adherence to AICPA and PCAOB standards.`,
   "mission": "To deliver zero-penalty federal and state tax compliance, transparent GAAP audit assurance, and actionable financial clarity powered by modern practice technology.",
   "vision": "To set the benchmark for digitally native US CPA and advisory practices where compliance is proactive, auditable, and effortless.",
   "values_json": [
@@ -238,8 +245,8 @@ export const DEFAULT_CMS: CmsContent = {
   "contact_address": "Suite 1400, 350 Madison Avenue, New York, NY 10017",
   "business_hours": "Mon \u2013 Fri: 8:30 AM \u2013 6:00 PM EST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Information We Collect\nWhen you submit an inquiry or engage thrumble.audit for CPA, tax, or audit services, we collect business and personal identification details including your name, email address, phone number, organization name, EIN, Federal Tax ID, and financial documents necessary to perform our engagement.\n\n## 2. How We Use Your Data\nWe process your information exclusively to:\n- Respond to audit, tax, and compliance consultation inquiries logged in our ERP admin panel.\n- Prepare and e-file Federal IRS returns (Form 1120, 1120-S, 1065, 1040), State Sales & Use Tax returns, 1099/W-2 statements, and GAAP audit reports.\n- Maintain audit workpapers and regulatory trails required by applicable US Federal law, AICPA, and PCAOB guidelines.\n\n## 3. Data Security & SOC 2 Vault Protection\nAll client documents, tax filings, and contact inquiries are stored inside SOC 2 Type II access-controlled environments with role-based permissions, audit logs, and encrypted transport (HTTPS/TLS).\n\n## 4. Confidentiality, CCPA & Retention\nWe never sell or rent client financial records. Audit workpapers and tax records are retained strictly in accordance with IRS, Sarbanes-Oxley (SOX), and CCPA/state privacy mandates.\n\n## 5. Your Rights & Contact\nTo request correction, export, or deletion of non-statutory inquiry data under CCPA or applicable state law, contact our Data Compliance Officer at advisory@thrumble-audit.com.",
-  "terms_of_service_content": "## 1. Scope of Platform & Advisory Services\nThis portal provides public information on our CPA practice, live federal and state compliance schedules sourced from thrumble.audit ERP, and direct inquiry channels. Submitting a contact form does not establish a formal CPA-client engagement until an Engagement Letter is executed.\n\n## 2. Accuracy of Compliance Calendars\nWhile our ERP compliance calendar is maintained in alignment with IRS, SEC, and State Department of Revenue announcements, filing deadlines may be extended or revised by official notices. Always confirm final filing dates with your assigned CPA partner.\n\n## 3. Client Portal & Credentials\nAuthorized clients granted portal access must safeguard login credentials and ensure timely submission of trial balances, bank statements, and reconciliations prior to filing cutoffs.\n\n## 4. Intellectual Property\nAll content, workflows, compliance trackers, and portal designs belong to thrumble.audit and its licensors and may not be redistributed without written consent.\n\n## 5. Governing Law\nThese Terms are governed by the laws of the State of New York and applicable US Federal law, with exclusive jurisdiction vested in the state and federal courts of New York County, New York.",
+  "privacy_policy_content": `## 1. Information We Collect\nWhen you submit an inquiry or engage ${BRAND_LOGO_TEXT} for CPA, tax, or audit services, we collect business and personal identification details including your name, email address, phone number, organization name, EIN, Federal Tax ID, and financial documents necessary to perform our engagement.\n\n## 2. How We Use Your Data\nWe process your information exclusively to:\n- Respond to audit, tax, and compliance consultation inquiries logged in our ERP admin panel.\n- Prepare and e-file Federal IRS returns (Form 1120, 1120-S, 1065, 1040), State Sales & Use Tax returns, 1099/W-2 statements, and GAAP audit reports.\n- Maintain audit workpapers and regulatory trails required by applicable US Federal law, AICPA, and PCAOB guidelines.\n\n## 3. Data Security & SOC 2 Vault Protection\nAll client documents, tax filings, and contact inquiries are stored inside SOC 2 Type II access-controlled environments with role-based permissions, audit logs, and encrypted transport (HTTPS/TLS).\n\n## 4. Confidentiality, CCPA & Retention\nWe never sell or rent client financial records. Audit workpapers and tax records are retained strictly in accordance with IRS, Sarbanes-Oxley (SOX), and CCPA/state privacy mandates.\n\n## 5. Your Rights & Contact\nTo request correction, export, or deletion of non-statutory inquiry data under CCPA or applicable state law, contact our Data Compliance Officer at advisory@thrumble-audit.com.`,
+  "terms_of_service_content": `## 1. Scope of Platform & Advisory Services\nThis portal provides public information on our CPA practice, live federal and state compliance schedules sourced from ${BRAND_LOGO_TEXT} ERP, and direct inquiry channels. Submitting a contact form does not establish a formal CPA-client engagement until an Engagement Letter is executed.\n\n## 2. Accuracy of Compliance Calendars\nWhile our ERP compliance calendar is maintained in alignment with IRS, SEC, and State Department of Revenue announcements, filing deadlines may be extended or revised by official notices. Always confirm final filing dates with your assigned CPA partner.\n\n## 3. Client Portal & Credentials\nAuthorized clients granted portal access must safeguard login credentials and ensure timely submission of trial balances, bank statements, and reconciliations prior to filing cutoffs.\n\n## 4. Intellectual Property\nAll content, workflows, compliance trackers, and portal designs belong to ${BRAND_LOGO_TEXT} and its licensors and may not be redistributed without written consent.\n\n## 5. Governing Law\nThese Terms are governed by the laws of the State of New York and applicable US Federal law, with exclusive jurisdiction vested in the state and federal courts of New York County, New York.`,
   "footer_description": "US CPA & Practice Management ERP delivering GAAP audits, Federal/State tax compliance, and fractional CFO advisory.",
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/audit-erp",

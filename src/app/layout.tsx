@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Newsreader, Public_Sans, Fira_Code } from "next/font/google";
 import "./globals.css";
+import { BRAND_LOGO_TEXT } from "@/lib/defaults";
 
 const newsreader = Newsreader({
   subsets: ["latin"],
@@ -22,9 +23,9 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.audit — US CPA, Audit & Federal/State Tax Compliance ERP",
+  title: `${BRAND_LOGO_TEXT} — US CPA, Audit & Federal/State Tax Compliance ERP`,
   description:
-    "From Financial Statement Audits and Federal Form 1120/1065 filings to Multi-State Sales & Use Tax, 1099/W-2 withholding, and encrypted client vaults, thrumble.audit connects your business directly to our CPA practice workflow.",
+    `From Financial Statement Audits and Federal Form 1120/1065 filings to Multi-State Sales & Use Tax, 1099/W-2 withholding, and encrypted client vaults, ${BRAND_LOGO_TEXT} connects your business directly to our CPA practice workflow.`,
 };
 
 export default function RootLayout({

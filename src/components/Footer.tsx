@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Mail, Phone, MapPin, Clock, ExternalLink } from "lucide-react";
-import { APP_CONFIG } from "@/lib/defaults";
+import { APP_CONFIG, FOOTER_CREDITS } from "@/lib/defaults";
 import type { CmsContent } from "@/lib/types";
 
 export function Footer({
@@ -141,7 +141,7 @@ export function Footer({
       <div className="border-t border-white/10 bg-[#0A1417]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[11px] text-[#9CA3AF]">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span>&copy; {new Date().getFullYear()} {cms.site_name}</span>
+            <span>{FOOTER_CREDITS}</span>
             <span className="text-white/20">|</span>
             <span>STATUTORY PRACTICE LEDGER</span>
             <span className="text-white/20">|</span>
