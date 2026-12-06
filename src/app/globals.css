@@ -1,9 +1,18 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-public-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-fira-code), ui-monospace, SFMono-Regular, monospace;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
+    background-color: #F9F8F6;
+    color: #111827;
   }
+
   body {
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }

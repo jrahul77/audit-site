@@ -1,15 +1,30 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Newsreader, Public_Sans, Fira_Code } from "next/font/google";
 import "./globals.css";
 
-const fontSans = Plus_Jakarta_Sans({
+const newsreader = Newsreader({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-newsreader",
+});
+
+const publicSans = Public_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-public-sans",
+});
+
+const firaCode = Fira_Code({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-fira-code",
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.audit — Chartered Accountancy, Tax & Statutory Compliance ERP",
-  description: "From Statutory Audits and GST GSTR-1/3B/9 filings to ITR, TDS returns, and encrypted client document vaults, thrumble.audit connects your business directly to our chartered practice workflow.",
+  title: "thrumble.audit — US CPA, Audit & Federal/State Tax Compliance ERP",
+  description:
+    "From Financial Statement Audits and Federal Form 1120/1065 filings to Multi-State Sales & Use Tax, 1099/W-2 withholding, and encrypted client vaults, thrumble.audit connects your business directly to our CPA practice workflow.",
 };
 
 export default function RootLayout({
@@ -18,8 +33,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${fontSans.className} bg-white text-slate-900 antialiased`}>
+    <html
+      lang="en"
+      className={`${newsreader.variable} ${publicSans.variable} ${firaCode.variable}`}
+    >
+      <body className="font-sans bg-[#F9F8F6] text-[#111827] antialiased selection:bg-[#1D4ED8]/15 selection:text-[#14262B]">
         {children}
       </body>
     </html>
