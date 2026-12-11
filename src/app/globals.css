@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+:root {
+  --font-newsreader: "Newsreader";
+  --font-public-sans: "Public Sans";
+  --font-fira-code: "Fira Code";
+}
+
+
 @theme inline {
   --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-public-sans), -apple-system, BlinkMacSystemFont, sans-serif;

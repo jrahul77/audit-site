@@ -1,26 +1,6 @@
 import type { Metadata } from "next";
-import { Newsreader, Public_Sans, Fira_Code } from "next/font/google";
 import "./globals.css";
 import { BRAND_LOGO_TEXT } from "@/lib/defaults";
-
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-newsreader",
-});
-
-const publicSans = Public_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-public-sans",
-});
-
-const firaCode = Fira_Code({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-fira-code",
-});
 
 export const metadata: Metadata = {
   title: `${BRAND_LOGO_TEXT} — US CPA, Audit & Federal/State Tax Compliance ERP`,
@@ -36,8 +16,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${newsreader.variable} ${publicSans.variable} ${firaCode.variable}`}
     >
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Public+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet" />
+      </head>
       <body className="font-sans bg-[#F9F8F6] text-[#111827] antialiased selection:bg-[#1D4ED8]/15 selection:text-[#14262B]">
         {children}
       </body>
