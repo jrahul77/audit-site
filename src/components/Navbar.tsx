@@ -107,7 +107,7 @@ export function Navbar({
             </span>
 
             <a
-              href={apiBaseUrl}
+              href="https://audit.themestacker.com"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider font-medium text-[#111827] hover:text-[#1D4ED8] px-3 py-1.5 rounded-sm border border-[#D1D5DB] hover:border-[#1D4ED8] bg-white transition"
@@ -165,7 +165,7 @@ export function Navbar({
               </span>
             </div>
             <a
-              href={apiBaseUrl}
+              href="https://audit.themestacker.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full text-center px-4 py-2.5 rounded-sm font-mono text-xs uppercase tracking-wider font-medium border border-[#D1D5DB] text-[#111827] hover:border-[#14262B]"

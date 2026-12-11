@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, Clock, ExternalLink } from "lucide-react";
+import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { APP_CONFIG, FOOTER_CREDITS } from "@/lib/defaults";
 import type { CmsContent } from "@/lib/types";
 
@@ -25,14 +25,6 @@ export function Footer({
           <p className="text-sm text-[#9CA3AF] leading-relaxed">
             {cms.footer_description || cms.tagline}
           </p>
-          <a
-            href={`${apiBaseUrl}/website-cms`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#F9F8F6] hover:text-[#F59E0B] border-b border-[#B45309]/60 pb-0.5 transition"
-          >
-            Manage Content in Laravel CMS <ExternalLink className="w-3 h-3" />
-          </a>
         </div>
 
         <div>
@@ -65,7 +57,7 @@ export function Footer({
             </li>
             <li>
               <a
-                href={apiBaseUrl}
+                href="https://audit.themestacker.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#93C5FD] hover:text-white transition font-mono text-xs"
